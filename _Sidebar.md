@@ -4,7 +4,7 @@
 
 ## [[Gamemodes]]
 
-[[Creating a gamemode]]
+[[Creating a Gamemode]]
 
 ## [[Addons]]
 
