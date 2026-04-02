@@ -1,7 +1,11 @@
-[[Home]]
+## [[Home]]
 
-[[Introduction]]
+## [[Introduction]]
 
-[[Gamemodes]]
+## [[Gamemodes]]
 
-[[Addons]]
+[[Creating a gamemode]]
+
+## [[Addons]]
+
+[[Creating an addon]]
