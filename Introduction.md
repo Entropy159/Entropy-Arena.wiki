@@ -22,6 +22,8 @@ Once you have your area walled off, the next step is to choose a [[Gamemode|Game
 
 Once you have met the requirements, you can create the map. Use /arena map create <Map name (can have quotes if there are spaces)> <gamemode> <corner 1> <corner 2>. This will create the map if it's valid, or tell you why it isn't.
 
+## Conclusion
+
 Now that you have a lobby and some maps, you are ready to get started! Use /arena start to initiate the cycle, and /arena stop to stop it at any time. The cycle will not persist across sessions, so if the world closes then it stops anyways. Gather some friends and start playing!
 
 If you'd like to dive a little deeper, take a look at the mod configs and tweak them to your liking, or if you want to make an addon, take a look at [[Addons]].
