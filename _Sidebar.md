@@ -4,4 +4,6 @@
 
 [[Gamemodes]]
 
+[[Configuration]]
+
 [[Addons]]
