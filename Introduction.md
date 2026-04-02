@@ -24,4 +24,4 @@ Once you have met the requirements, you can create the map. Use /arena map creat
 
 Now that you have a lobby and some maps, you are ready to get started! Use /arena start to initiate the cycle, and /arena stop to stop it at any time. The cycle will not persist across sessions, so if the world closes then it stops anyways. Gather some friends and start playing!
 
-If you'd like to dive a little deeper, take a look at [[Configuration]], or if you want to make an addon, take a look at [[Addons]].
+If you'd like to dive a little deeper, take a look at the mod configs and tweak them to your liking, or if you want to make an addon, take a look at [[Addons]].
