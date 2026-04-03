@@ -11,7 +11,7 @@ The mod centers around a core gameplay cycle:
 Now that you know the gist of how the mod works, let's look at how to get started.
 
 ## Lobby
-The very first thing to do is to make the lobby. You can decorate it however you want, but the important thing is to set the position using /arena setLobbyPos <position>.
+The very first thing to do is to make the lobby. You can decorate it however you want, but the important thing is to set the position using ```/arena setLobbyPos <position>```.
 
 ## Maps
 Maps are the locations players will fight in. The mod does not come with any built-in; instead, it is left to you to create them (or download them from somewhere). It is important to remember that maps are not stored as separate files, they only store some information such as the gamemode and location, and the map itself is simply whatever you put inside the designated area. Any changes made to the map outside a match will persist, just like the rest of the world. However, during a match, the mod keeps a backup of the map right before the match started, which replaces the map once the match ends, to revert any changes made while in the match. This includes entities; they are saved and loaded just like the blocks, so keep that in mind when creating your maps.
@@ -20,10 +20,14 @@ To create a map, you will first want to find a nice area to build it in. This is
 
 Once you have your area walled off, the next step is to choose a [[Gamemode|Gamemodes]]. This will affect the rest of the requirements, as each gamemode has different requirements for the map. Once you have a gamemode selected, make sure your map meets the requirements. One requirement is consistent across all gamemodes: spawnpoints. Spawnpoints are designated with the Spawnpoint block; just place one down wherever you want a player to be able to spawn. The spawns can be colored to specific teams by clicking on them with a dye, as long as there is a team for that color.
 
-Once you have met the requirements, you can create the map. Use /arena map create <Map name (can have quotes if there are spaces)> <gamemode> <corner 1> <corner 2>. This will create the map if it's valid, or tell you why it isn't.
+Once you have met the requirements, you can create the map. Use ```/arena map create <Map name (can have spaces if there are quotes)> <gamemode> <corner 1> <corner 2>```. This will create the map if it's valid, or tell you why it isn't.
+
+## Loadouts
+
+Loadouts are sets of items that are given to the player when they respawn. To make one, simply arrange your inventory into the loadout, then use ```/arena loadout add <name>``` to add it to the list of available loadouts.
 
 ## Conclusion
 
-Now that you have a lobby and some maps, you are ready to get started! Use /arena start to initiate the cycle, and /arena stop to stop it at any time. The cycle will not persist across sessions, so if the world closes then it stops anyways. Gather some friends and start playing!
+Now that you have a lobby, some maps, and at least one loadout, you are ready to get started! Use ```/arena start``` to initiate the cycle, and ```/arena stop``` to stop it at any time. The cycle will not persist across sessions, so if the world closes then it stops anyways. Gather some friends and start playing!
 
 If you'd like to dive a little deeper, take a look at the mod configs and tweak them to your liking, or if you want to make an addon, take a look at [[Addons]].
