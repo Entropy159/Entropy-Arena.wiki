@@ -22,6 +22,10 @@ Once you have your area walled off, the next step is to choose a [[Gamemode|Game
 
 Once you have met the requirements, you can create the map. Use ```/arena map create <Map name (can have spaces if there are quotes)> <gamemode> <corner 1> <corner 2>```. This will create the map if it's valid, or tell you why it isn't.
 
+It's good to note that when you create a map, it will take a screenshot of it to display when voting. If you don't like the screenshot, you can update it by using ```/arena map update <name>```, and it will update the time, weather, and screenshot of the map.
+
+You can also use ```/arena map load <name>``` to "load" a map, setting the time and weather to the stored values, and teleporting you to the center.
+
 ## Loadouts
 
 Loadouts are sets of items that are given to the player when they respawn. To make one, simply arrange your inventory into the loadout, then use ```/arena loadout add <name>``` to add it to the list of available loadouts.
