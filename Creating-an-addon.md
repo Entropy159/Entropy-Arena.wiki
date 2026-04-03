@@ -17,7 +17,7 @@ registrate_version = MC1.21-1.3.0+67
 
 Once you have a project set up, explore the pages below for information on various things you can do. Also remember that the code is open source, so look at how this mod does things for an idea of how to do it yourself.
 
-The mod contains many utility functions, they can be found in [ArenaUtils](../../blob/main/src/main/java/com/entropy/arena/api/ArenaUtils.java) and [ArenaRenderingUtils](../../blob/main/src/main/java/com/entropy/arena/api/client/ArenaRenderingUtils.java). Look at these classes to see what they can do.
+The mod contains many utility functions, they can be found in [ArenaUtils](../blob/main/src/main/java/com/entropy/arena/api/ArenaUtils.java) and [ArenaRenderingUtils](../blob/main/src/main/java/com/entropy/arena/api/client/ArenaRenderingUtils.java). Look at these classes to see what they can do.
 
 [[Creating a Gamemode]]
 
