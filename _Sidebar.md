@@ -4,8 +4,12 @@
 
 ## [[Gamemodes]]
 
-[[Creating a Gamemode]]
-
 ## [[Addons]]
 
 [[Creating an addon]]
+
+[[Creating a Gamemode]]
+
+[[Using events]]
+
+[[Loadout serializers]]
