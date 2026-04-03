@@ -15,6 +15,8 @@ Then add this line to gradle.properties:
 registrate_version = MC1.21-1.3.0+67
 ```
 
+You do not need to package registrate with your mod using jar-in-jar, as this mod will already have it.
+
 Once you have a project set up, explore the pages below for information on various things you can do. Also remember that the code is open source, so look at how this mod does things for an idea of how to do it yourself.
 
 The mod contains many utility functions, they can be found in [ArenaUtils](../blob/main/src/main/java/com/entropy/arena/api/ArenaUtils.java) and [ArenaRenderingUtils](../blob/main/src/main/java/com/entropy/arena/api/client/ArenaRenderingUtils.java). Look at these classes to see what they can do.
