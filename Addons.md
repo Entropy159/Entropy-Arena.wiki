@@ -7,11 +7,3 @@ If there is an addon not on this list, please [open an issue](https://github.com
 Current list of addons:
 
 --None--
-
-Planned addons:
-
-Superb Arena - Superb Warfare
-
-Timeless and Classics Arena - Timeless and Classics Zero
-
-Iron's Spell Arena - Iron's Spells and Spellbooks
