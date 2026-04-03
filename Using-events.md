@@ -9,6 +9,9 @@ This is similar to MatchStartEvent and also has Pre and Post, but it's fired whe
 ### TeleportToLobbyEvent
 This event fires when a player is teleported to the lobby, and also has a Pre and Post variant.
 
+### GiveLoadoutEvent
+This event fires immediately after a loadout is deserialized and given to the player. It can be used to modify the contents of the inventory.
+
 ### ModifyGlowColorEvent
 This event fires on the client instead of the server, unlike most of the other events. It can be used to change the glow color of an entity.
 
