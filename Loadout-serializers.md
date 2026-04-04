@@ -1,4 +1,6 @@
-Loadout serializers are a way to extend upon the loadout system and add support for mods like Curios that have additional items. The base mod registers one, ```VanillaLoadoutSerializer```, that handles the vanilla inventory, but that's as far as built-in support goes.
+Loadout serializers are a way to extend upon the loadout system and add support for mods like Curios that have additional items. The base mod supports the following mods in addition to the vanilla inventory:
+
+- Curios API
 
 You can create your own serializer in two easy steps:
 
@@ -8,4 +10,4 @@ This is just a class that extends ```LoadoutSerializer``` and implements the met
 
 ## Register the serializer
 
-This is as easy as adding one line in your mod's constructor, calling ```LoadoutSerializerRegistry.addSerializer(new CustomLoadoutSerializer())```, replacing ```CustomLoadoutSerializer``` with your serializer class.
+This is as easy as adding one line in your mod's constructor, calling ```LoadoutSerializerRegistry.addSerializer("name", new CustomLoadoutSerializer())```, replacing ```CustomLoadoutSerializer``` with your serializer class.
