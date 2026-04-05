@@ -28,7 +28,9 @@ You can also use ```/arena map load <name>``` to "load" a map, setting the time 
 
 ## Loadouts
 
-Loadouts are sets of items that are given to the player when they respawn. To make one, simply arrange your inventory into the loadout, then use ```/arena loadout add <name>``` to add it to the list of available loadouts.
+Loadouts are sets of items that are given to the player when they respawn. To make one, simply arrange your inventory into the loadout, then use ```/loadout add <name>``` to add it to the list of available loadouts.
+
+Each player can choose a loadout using '''/loadout select <name>'''.
 
 ## Conclusion
 
